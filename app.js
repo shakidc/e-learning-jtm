@@ -174,7 +174,8 @@ const courseData = {
       { title: "Contoh Soal dan Pembahasan Penerapan Metode Root Locus.pdf", file: "./materi/kendali/Contoh Soal dan Pembahasan Penerapan Metode Root Locus.pdf" },
       { title: "Contoh Soal dan Pembahasan Penerapan Metode Root Locus (Komputasi)", file: "./materi/kendali/Contoh_Soal_dan_Pembahasan_Penerapan_Metode_Root_Locus.ipynb" },
       { title: "Bahan Ajar Minggu 11 Sistem Kendali.pdf", file: "./materi/kendali/Materi Sistem Kendali Minggu 11.pdf" },
-      { title: "Contoh Studi Kasus Implementasi Kendali PID", file: "./materi/kendali/Contoh_Studi_Kasus_Kendali_PID.ipynb" }
+      { title: "Contoh Studi Kasus Implementasi Kendali PID", file: "./materi/kendali/Contoh_Studi_Kasus_Kendali_PID.ipynb" },
+      { title: "Bahan Ajar Minggu 12 Sistem Kendali.pdf", file: "./materi/kendali/Materi Sistem Kendali Minggu 12.pdf" }
     ],
     tugas: [
       { title: "Tugas 1: Pemodelan dan Dinamika Sistem", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-3", deadline: "30 September 2026 | 23:59 WIB", driveLink: "https://forms.gle/hWPyj8LdRu2EVJz39" },
@@ -196,7 +197,8 @@ const courseData = {
     "bahan-ajar": [
       { title: "Bahan Ajar Minggu 2 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 2.pdf" },
       { title: "Bahan Ajar Minggu 10 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 10.pdf" },
-      { title: "Bahan Ajar Minggu 11 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 11.pdf" }
+      { title: "Bahan Ajar Minggu 11 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 11.pdf" },
+      { title: "Bahan Ajar Minggu 12 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 12.pdf" }
     ],
     tugas: []
   }
