@@ -64,7 +64,8 @@ const courseData = {
       { title: "Soal UTS Logika Pemrograman 2026.pdf", file: "./materi/logpro/Soal UTS Logika Pemrograman 2026.pdf" },
       { title: "Logika Pemrograman (2026) Minggu 9.pdf", file: "./materi/logpro/Logika Pemrograman (2026) Minggu 9.pdf" },
       { title: "Logika Pemrograman (2026) Minggu 10.pdf", file: "./materi/logpro/Logika Pemrograman (2026) Minggu 10.pdf" },
-      { title: "Logika Pemrograman (2026) Minggu 11.pdf", file: "./materi/logpro/Logika Pemrograman (2026) Minggu 11.pdf" }
+      { title: "Logika Pemrograman (2026) Minggu 11.pdf", file: "./materi/logpro/Logika Pemrograman (2026) Minggu 11.pdf" },
+      { title: "Praktik 1 Logika Pemrograman", file: "./materi/logpro/Praktik_I_Logika_Pemrograman.ipynb" }
     ],
     tugas: [
       { title: "Kuis 1", desc: "Silakan kerjakan sesuai dengan ketentuan pada halaman website kuis berikut", deadline: "15 Oktober 2026 | 12:00 WIB", driveLink: "https://shakidc.github.io/kuis1-logpro/" }
