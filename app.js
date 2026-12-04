@@ -65,7 +65,8 @@ const courseData = {
       { title: "Logika Pemrograman (2026) Minggu 9.pdf", file: "./materi/logpro/Logika Pemrograman (2026) Minggu 9.pdf" },
       { title: "Logika Pemrograman (2026) Minggu 10.pdf", file: "./materi/logpro/Logika Pemrograman (2026) Minggu 10.pdf" },
       { title: "Logika Pemrograman (2026) Minggu 11.pdf", file: "./materi/logpro/Logika Pemrograman (2026) Minggu 11.pdf" },
-      { title: "Praktik 1 Logika Pemrograman", file: "./materi/logpro/Praktik_I_Logika_Pemrograman.ipynb" }
+      { title: "Praktik 1 Logika Pemrograman", file: "./materi/logpro/Praktik_I_Logika_Pemrograman.ipynb" },
+      { title: "Praktik 2 Logika Pemrograman", file: "./materi/logpro/Praktik_II_Logika_Pemrograman.ipynb" }
     ],
     tugas: [
       { title: "Kuis 1", desc: "Silakan kerjakan sesuai dengan ketentuan pada halaman website kuis berikut", deadline: "15 Oktober 2026 | 12:00 WIB", driveLink: "https://shakidc.github.io/kuis1-logpro/" }
@@ -179,8 +180,11 @@ const courseData = {
       { title: "Bahan Ajar Minggu 12 Sistem Kendali.pdf", file: "./materi/kendali/Materi Sistem Kendali Minggu 12.pdf" }
     ],
     tugas: [
-      { title: "Tugas 1: Pemodelan dan Dinamika Sistem", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-3", deadline: "30 September 2026 | 23:59 WIB", driveLink: "https://forms.gle/hWPyj8LdRu2EVJz39" },
-      { title: "UTS", desc: "Silakan lakukan pengumpulan sesuai dengan instruksi yang diberikan", deadline: "06 November 2026 | 21:00 WIB", driveLink: "https://forms.gle/cnmTAzosQtkgVrbf6" }
+      { title: "Tugas 1 Kelas A1: Pemodelan dan Dinamika Sistem", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-3", deadline: "30 September 2026 | 23:59 WIB", driveLink: "https://forms.gle/hWPyj8LdRu2EVJz39" },
+      { title: "UTS", desc: "Silakan lakukan pengumpulan sesuai dengan instruksi yang diberikan", deadline: "06 November 2026 | 21:00 WIB", driveLink: "https://forms.gle/cnmTAzosQtkgVrbf6" },
+      { title: "Tugas 2 Kelas A3: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "07 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/cWAwNkVW9fYy3dvy8" },
+      { title: "Tugas 2 Kelas A4: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "08 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/rRf955JLHoTBumdJA" },
+      { title: "Tugas 2 Kelas A1: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "09 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/1Bzs72aqTWGaTwiM6" }
     ]
   },
   mekatronika_1: {
