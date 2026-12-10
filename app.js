@@ -177,14 +177,16 @@ const courseData = {
       { title: "Contoh Soal dan Pembahasan Penerapan Metode Root Locus (Komputasi)", file: "./materi/kendali/Contoh_Soal_dan_Pembahasan_Penerapan_Metode_Root_Locus.ipynb" },
       { title: "Bahan Ajar Minggu 11 Sistem Kendali.pdf", file: "./materi/kendali/Materi Sistem Kendali Minggu 11.pdf" },
       { title: "Contoh Studi Kasus Implementasi Kendali PID", file: "./materi/kendali/Contoh_Studi_Kasus_Kendali_PID.ipynb" },
-      { title: "Bahan Ajar Minggu 12 Sistem Kendali.pdf", file: "./materi/kendali/Materi Sistem Kendali Minggu 12.pdf" }
+      { title: "Bahan Ajar Minggu 12 Sistem Kendali.pdf", file: "./materi/kendali/Materi Sistem Kendali Minggu 12.pdf" },
+      { title: "Bahan Tugas 3", file: "./materi/kendali/Bahan_Tugas_3.zip" }
     ],
     tugas: [
       { title: "Tugas 1 Kelas A1: Pemodelan dan Dinamika Sistem", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-3", deadline: "30 September 2026 | 23:59 WIB", driveLink: "https://forms.gle/hWPyj8LdRu2EVJz39" },
       { title: "UTS", desc: "Silakan lakukan pengumpulan sesuai dengan instruksi yang diberikan", deadline: "06 November 2026 | 21:00 WIB", driveLink: "https://forms.gle/cnmTAzosQtkgVrbf6" },
       { title: "Tugas 2 Kelas A3: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "07 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/cWAwNkVW9fYy3dvy8" },
       { title: "Tugas 2 Kelas A4: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "08 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/rRf955JLHoTBumdJA" },
-      { title: "Tugas 2 Kelas A1: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "09 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/1Bzs72aqTWGaTwiM6" }
+      { title: "Tugas 2 Kelas A1: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "09 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/1Bzs72aqTWGaTwiM6" },
+      { title: "Tugas 3: Perancangan Sistem Kendali Robot Line Follower", desc: "Silakan lengkapi kode sumber kendali_line_follower.ipynb yang terdapat pada berkas Bahan_Tugas_3.zip, kumpulkan beserta berkas PDF dari datasheet motor yang digunakan dan digabung menjadi berkas .zip", deadline: "12 Desember 2026 | 23:00 WIB", driveLink: "https://forms.gle/8bwN9EyJ8onUnoMs9" }
     ]
   },
   mekatronika_1: {
