@@ -206,7 +206,10 @@ const courseData = {
       { title: "Bahan Ajar Minggu 2 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 2.pdf" },
       { title: "Bahan Ajar Minggu 10 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 10.pdf" },
       { title: "Bahan Ajar Minggu 11 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 11.pdf" },
-      { title: "Bahan Ajar Minggu 12 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 12.pdf" }
+      { title: "Bahan Ajar Minggu 12 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 12.pdf" },
+      { title: "Bahan Praktik 1", file: "./materi/mekatro1/Praktik_1_Lift_Barang_Otomatis_ASRS.zip" },
+      { title: "Bahan Praktik 2", file: "./materi/mekatro1/Praktik_2_Gimbal_Stabilizer.zip" },
+      { title: "Bahan Praktik 3", file: "./materi/mekatro1/Praktik_3_Wireless_Cruise_Control.zip" }
     ],
     tugas: []
   }
