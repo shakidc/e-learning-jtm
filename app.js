@@ -193,7 +193,8 @@ const courseData = {
   mekatronika_1: {
     virtualLab: [
       { title: "Tinkercad", url: "https://www.tinkercad.com/" },
-      { title: "Wokwi", url: "https://wokwi.com/" }
+      { title: "Wokwi", url: "https://wokwi.com/" },
+      { title: "Cirkit Designer", url: "https://app.cirkitdesigner.com/" }
     ],
     materi: [
       { title: "Materi 1: Pengantar Mekatronika", desc: "Pengenalan Sistem Mekatronika dan Contoh-contoh Aplikasinya." },
