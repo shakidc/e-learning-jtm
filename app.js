@@ -210,9 +210,12 @@ const courseData = {
       { title: "Bahan Ajar Minggu 12 Mekatronika I.pdf", file: "./materi/mekatro1/Materi Mekatronika I Minggu 12.pdf" },
       { title: "Bahan Praktik 1", file: "./materi/mekatro1/Praktik_1_Lift_Barang_Otomatis_ASRS.zip" },
       { title: "Bahan Praktik 2", file: "./materi/mekatro1/Praktik_2_Gimbal_Stabilizer.zip" },
-      { title: "Bahan Praktik 3", file: "./materi/mekatro1/Praktik_3_Wireless_Cruise_Control.zip" }
+      { title: "Bahan Praktik 3", file: "./materi/mekatro1/Praktik_3_Wireless_Cruise_Control.zip" },
+      { title: "Panduan UAS", file: "./materi/mekatro1/UAS Mekatronika I.pdf" }
     ],
-    tugas: []
+    tugas: [
+      { title: "Final Project UAS: Perancangan Mini Solar Car", desc: "Silakan susun laporan project akhir sesuai dengan instruksi yang telah diberikan pada berkas UAS Mekatronika I.pdf", deadline: "7 Januari 2027 | 21:00 WIB", driveLink: "https://forms.gle/YBE9zsddYMa5hzcd9" }
+    ]
   }
 };
 
