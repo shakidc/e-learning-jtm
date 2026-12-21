@@ -72,7 +72,7 @@ const courseData = {
     tugas: [
       { title: "Kuis 1", desc: "Silakan kerjakan sesuai dengan ketentuan pada halaman website kuis berikut", deadline: "15 Oktober 2026 | 12:00 WIB", driveLink: "https://shakidc.github.io/kuis1-logpro/" },
       { title: "UAS Kelas TM04", desc: "Silakan kerjakan sesuai dengan ketentuan pada halaman website UAS berikut", deadline: "21 Desember 2026 | 12:30 WIB", driveLink: "https://shakidc.github.io/uas-logpro/" },
-      { title: "UAS Kelas TM01", desc: "Silakan kerjakan sesuai dengan ketentuan pada halaman website UAS berikut", deadline: "22 Desember 2026 | 10:30 WIB", driveLink: "#" }
+      { title: "UAS Kelas TM01", desc: "Silakan kerjakan sesuai dengan ketentuan pada halaman website UAS berikut", deadline: "22 Desember 2026 | 10:30 WIB", driveLink: "https://shakidc.github.io/uas-logpro/" }
     ]
   },
   analisis_numerik: {
