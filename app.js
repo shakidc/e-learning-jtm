@@ -15,7 +15,7 @@ const courseData = {
     ],
     "bahan-ajar": [
       { title: "Rencana Perkuliahan Semester.pdf", file: "./materi/fisika1/RPS_Fisika1.pdf" },
-      { title: "Soal UAS Fisika I 2025.pdf", file: "./materi/fisika1/UAS Fisika I 2025.pdf" }
+      { title: "Soal UAS Fisika I 2026.pdf", file: "./materi/fisika1/UAS Fisika I 2026.pdf" }
     ],
     tugas: [
       //{ title: "Tugas Mandiri 1: Problem Set Kinematika & Dinamika Newton", desc: "Selesaikan soal nomor 1-10 pada modul penugasan terlampir. Kumpulkan berkas jawaban dalam format PDF.", deadline: "04 Juni 2026", driveLink: "https://drive.google.com/" }
