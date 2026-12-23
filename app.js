@@ -189,7 +189,9 @@ const courseData = {
       { title: "Tugas 2 Kelas A3: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "07 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/cWAwNkVW9fYy3dvy8" },
       { title: "Tugas 2 Kelas A4: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "08 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/rRf955JLHoTBumdJA" },
       { title: "Tugas 2 Kelas A1: Pemodelan dan Perancangan Sistem Kendali", desc: "Silakan kerjakan sesuai dengan perintah tugas pada pertemuan minggu ke-12", deadline: "09 Desember 2026 | 21:00 WIB", driveLink: "https://forms.gle/1Bzs72aqTWGaTwiM6" },
-      { title: "Tugas 3: Perancangan Sistem Kendali Robot Line Follower", desc: "Silakan lengkapi kode sumber kendali_line_follower.ipynb yang terdapat pada berkas Bahan_Tugas_3.zip, kumpulkan beserta berkas PDF dari datasheet motor yang digunakan dan digabung menjadi berkas .zip", deadline: "12 Desember 2026 | 23:00 WIB", driveLink: "https://forms.gle/8bwN9EyJ8onUnoMs9" }
+      { title: "Tugas 3: Perancangan Sistem Kendali Robot Line Follower", desc: "Silakan lengkapi kode sumber kendali_line_follower.ipynb yang terdapat pada berkas Bahan_Tugas_3.zip, kumpulkan beserta berkas PDF dari datasheet motor yang digunakan dan digabung menjadi berkas .zip", deadline: "12 Desember 2026 | 23:00 WIB", driveLink: "https://forms.gle/8bwN9EyJ8onUnoMs9" },
+      { title: "Final Project: Perancangan Robot Line Follower (Tahap Awal)", desc: "Silakan kumpulkan berkas PDF sesuai dengan ketentuan tugas pada pertemuan terakhir", deadline: "28 Desember 2026 | 22:00 WIB", driveLink: "https://forms.gle/U4GH9JAd5zBoL85s7" },
+      { title: "Final Project: Perancangan Robot Line Follower (Tahap Final)", desc: "Silakan kumpulkan berkas PDF final dari final project kelompok Anda", deadline: "05 Januari 2027 | 22:00 WIB", driveLink: "#" }
     ]
   },
   mekatronika_1: {
